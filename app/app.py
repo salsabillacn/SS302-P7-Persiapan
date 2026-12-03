@@ -15,7 +15,7 @@ READINGS: list["Reading"] = []  # disimpan di memori; hilang saat container diha
 
 class Reading(BaseModel):
     sensor_id: str = Field(..., examples=["aq-001"])
-    pm25: float = Field(..., ge=0, le=1000, description="PM2.5 dalam µg/m³")
+    pm25: float = Field(..., ge=-100, le=1000, description="PM2.5 dalam µg/m³")
     timestamp: datetime | None = None
 
 
